@@ -104,7 +104,7 @@ a.btn.wa{background:#0f7a4f}
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
-const WORKER_URL=""; // Cloudflare Worker address goes here
+const WORKER_URL="https://route-resume-api.ddemoforai.workers.dev/";
 const $=id=>document.getElementById(id);
 const say=t=>$("msg").textContent=t;
 const saved=window.claude?.hot?.data||{};
